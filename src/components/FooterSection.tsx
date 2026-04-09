@@ -19,9 +19,9 @@ const FooterSection = () => {
               </div>
             </div>
             <p className="text-sm text-gray-500 leading-relaxed mb-2">
-            International Conference on Data Science, Big Data Analytics & AI-Driven Innovation 2026
+            International Conference on Sustainable Automation & Industry 5.0
             </p>
-            <p className="text-sm text-gray-500">📅 13–14 May 2026 · Online</p>
+            <p className="text-sm text-gray-500">📅 10–11 June 2026 · Online</p>
             <p className="text-sm text-gray-500">🕗 8:00 AM – 12:00 PM IST</p>
             <p className="text-xs text-gray-400 mt-6">© 2026 OneGrasp Scientific Conferences. All Rights Reserved.</p>
           </div>

@@ -58,7 +58,7 @@ const AboutSection = () => {
         <motion.div initial={{ opacity: 0, y: 30 }} animate={inView ? { opacity: 1, y: 0 } : {}} transition={{ duration: 0.6 }}
           className="text-center mb-12">
           <h2 className="text-3xl md:text-5xl font-extrabold mb-4 text-gray-900">
-            About <span className="text-gradient-blue">IC-DSBA-AI 2026</span>
+            About <span className="text-gradient-blue">IC-SustAuto5</span>
           </h2>
           <p className="text-gray-500 text-base max-w-2xl mx-auto">
             Where Engineering Excellence Meets a Sustainable Tomorrow
@@ -85,7 +85,7 @@ const AboutSection = () => {
             </div>
 
             <p className="text-gray-600 text-[15px] leading-relaxed mb-5">
-              This conference addresses urgent challenges at the intersection of <span className="text-[#1A56DB] font-semibold">Data Science, Big Data Analytics,</span> and <span className="text-[#059669] font-semibold">AI-Driven Innovation 2026</span> — from intelligent data processing and machine learning breakthroughs to ethical AI governance and predictive analytics solutions.
+              This conference addresses urgent challenges at the intersection of <span className="text-[#1A56DB] font-semibold">Sustainable Automation, Industry 5.0,</span> and <span className="text-[#059669] font-semibold">Digital Transformation</span> — from intelligent manufacturing systems and IoT integration to sustainable engineering practices and AI-powered automation solutions.
             </p>
             <p className="text-gray-600 text-[15px] leading-relaxed mb-6">
               This brings together a global community of Engineers, Researchers, Industry Pioneers, Policy Shapers, and Students in a dynamic online format — featuring presentations, panel discussions, and live Q&A sessions.
@@ -137,7 +137,7 @@ const AboutSection = () => {
               <h4 className="text-sm font-bold text-[#D97706] uppercase tracking-wider mb-3">Event Details</h4>
               <div className="space-y-3">
                 {[
-                  { icon: Calendar, text: "13–14 May 2026", sub: "8:00 AM – 12:00 PM IST", color: "#1A56DB" },
+                  { icon: Calendar, text: "10–11 June 2026", sub: "8:00 AM – 12:00 PM IST", color: "#1A56DB" },
                   { icon: Globe2, text: "100% Online", sub: "Join from anywhere", color: "#059669" },
                   { icon: Users, text: "Open to All", sub: "Students to experts", color: "#D97706" },
                 ].map((d, i) => (

@@ -3,32 +3,34 @@ import { useState, useEffect } from "react";
 import { ChevronDown, Flame, Award, BookOpen, Users } from "lucide-react";
 import logo from "@/assets/logo.png";
 
-/* Conference audience / professionals grouped — Unsplash */
-const HERO_BG = "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1920&q=90";
+/* Sustainable automation / Industry 5.0 background — Unsplash */
+const HERO_BG = "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1920&q=90";
 
-/* ── Countdown Timer (counts to midnight today) ── */
+/* ── Countdown Timer (counts to event start date) ── */
 const CountdownTimer = () => {
-  const [time, setTime] = useState({ hours: 0, minutes: 0, seconds: 0 });
+  const targetDate = new Date("2026-05-13T08:00:00+05:30");
+  const [time, setTime] = useState({ days: 0, hours: 0, minutes: 0, seconds: 0 });
 
   useEffect(() => {
     const tick = () => {
       const now = new Date();
-     const TEN_MIN = 10 * 60 * 1000;
-const diff = TEN_MIN - (now.getTime() % TEN_MIN);
+      const diff = targetDate.getTime() - now.getTime();
+      const clamped = Math.max(diff, 0);
       setTime({
-        hours: Math.floor(diff / 3600000),
-        minutes: Math.floor((diff / 60000) % 60),
-        seconds: Math.floor((diff / 1000) % 60),
+        days: Math.floor(clamped / 86400000),
+        hours: Math.floor((clamped % 86400000) / 3600000),
+        minutes: Math.floor((clamped % 3600000) / 60000),
+        seconds: Math.floor((clamped % 60000) / 1000),
       });
     };
     tick();
     const id = setInterval(tick, 1000);
     return () => clearInterval(id);
-  }, []);
+  }, [targetDate]);
 
   return (
-    <div className="flex justify-center gap-2.5 md:gap-4">
-      {(["hours", "minutes", "seconds"] as const).map((unit) => (
+    <div className="flex flex-wrap justify-center gap-2.5 md:gap-4">
+      {(["days", "hours", "minutes", "seconds"] as const).map((unit) => (
         <div key={unit} className="bg-white/10 backdrop-blur-md rounded-xl p-2.5 sm:p-3 md:p-4 min-w-[56px] sm:min-w-[64px] md:min-w-[80px] text-center border border-white/20">
           <div className="text-xl sm:text-2xl md:text-3xl font-bold text-white tabular-nums">
             {String(time[unit]).padStart(2, "0")}
@@ -95,8 +97,7 @@ const HeroSection = () => {
           transition={{ duration: 0.8, delay: 0.15 }}
           className="text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-extrabold leading-[1.15] mb-4 text-white"
         >
-          <span className="text-lg sm:text-xl md:text-3xl lg:text-4xl font-bold text-white/80">International Conference on</span><br />
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-300 via-blue-400 to-cyan-300">Data Science, Big Data Analytics & AI-Driven Innovation 2026</span>
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-300 via-blue-400 to-cyan-300">International Conference on Sustainable Automation & Industry 5.0</span>
         </motion.h1>
 
         {/* Subtitle with value prop */}
@@ -130,7 +131,7 @@ const HeroSection = () => {
           transition={{ duration: 0.6, delay: 0.3 }}
           className="mb-6"
         >
-          <p className="text-white/70 text-xs uppercase tracking-widest mb-2 font-medium">Early registration ends in</p>
+          <p className="text-white/70 text-xs uppercase tracking-widest mb-2 font-medium">Event starts in</p>
           <CountdownTimer />
         </motion.div>
 

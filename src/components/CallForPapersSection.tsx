@@ -4,16 +4,16 @@ import { FileText, ChevronRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const paperTopics = [
-  "Data Science Methodologies & Advanced Analytics",
-  "Big Data Processing, Mining & Visualization",
-  "Artificial Intelligence & Machine Learning Innovations",
-  "Deep Learning, Neural Networks & AI Applications",
-  "Predictive Analytics & Business Intelligence",
-  "AI-Driven Innovation in Industry & Smart Systems",
-  "Natural Language Processing & Text Analytics",
-  "Computer Vision & Image Processing",
-  "Data Engineering, Warehousing & ETL Pipelines",
-  "Ethical AI, Data Privacy & Responsible Innovation",
+  "Sustainable Automation Technologies & Green Manufacturing",
+  "Industry 5.0: Human-Centric and Collaborative Systems",
+  "Smart Manufacturing & Cyber-Physical Systems",
+  "Industrial Internet of Things (IIoT) for Sustainability",
+  "AI & Robotics for Sustainable Industrial Automation",
+  "Energy-Efficient Systems & Renewable Energy Integration",
+  "Digital Twins & Smart Factory Innovations",
+  "Sustainable Supply Chain & Circular Economy",
+  "Human-Robot Collaboration & Intelligent Systems",
+  "Ethics, Safety & Responsible Innovation in Industry 5.0",
 ];
 
 const CallForPapersSection = () => {
